@@ -20,7 +20,7 @@ const transporter = nodemailer.createTransport({
 });
 
 // ── Contact endpoint ──────────────────────────────────────────
-app.post('/send-mail', async (req, res) => {
+app.post('/api/send-mail', async (req, res) => {
   const { name, email, subject, message } = req.body;
   if (!name || !email || !message) {
     return res.status(400).json({ error: 'Missing required fields' });

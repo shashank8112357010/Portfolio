@@ -1749,7 +1749,7 @@ shashank.<span class="code-keyword">build</span>(<span class="code-string">"your
       const fullMessage = `Service: ${service || 'Not specified'}\nBudget: ${budget}\nPhone: ${phone || 'N/A'}\n\n${message}`;
 
       try {
-        const res = await fetch('/send-mail', {
+        const res = await fetch('/api/send-mail', {
           method: 'POST',
           headers: { 'Content-Type': 'application/json' },
           body: JSON.stringify({
