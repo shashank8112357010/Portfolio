@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shashank Sharma — Resume</title>
+  <style>
+    *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+      color: #111;
+      background: #fff;
+      max-width: 800px;
+      margin: 0 auto;
+      padding: 2rem 2.5rem;
+      font-size: 14px;
+      line-height: 1.5;
+    }
+    a { color: #111; }
+    h1 { font-size: 1.8rem; font-weight: 700; letter-spacing: -0.5px; }
+    h2 {
+      font-size: 0.75rem;
+      text-transform: uppercase;
+      letter-spacing: 2px;
+      color: #666;
+      border-bottom: 1px solid #ddd;
+      padding-bottom: 0.3rem;
+      margin-top: 1.5rem;
+      margin-bottom: 0.8rem;
+    }
+    h3 { font-size: 0.95rem; font-weight: 600; }
+    .subtitle { font-size: 1rem; color: #666; margin-top: 0.2rem; }
+    .contact { margin-top: 0.5rem; font-size: 0.85rem; color: #444; }
+    .contact a { color: #444; text-decoration: none; }
+    .contact span { margin: 0 0.4rem; color: #ccc; }
+
+    .summary { font-size: 0.9rem; color: #333; }
+
+    .entry { margin-bottom: 1rem; }
+    .entry-header { display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; gap: 0.3rem; }
+    .entry .period { font-size: 0.8rem; color: #666; white-space: nowrap; }
+    .entry .company { font-size: 0.85rem; color: #666; }
+    .entry .tech { font-size: 0.8rem; color: #888; font-style: italic; }
+    .entry ul { padding-left: 1.2rem; margin-top: 0.3rem; font-size: 0.88rem; }
+    .entry ul li { margin-bottom: 0.15rem; }
+
+    .skills-grid { display: flex; flex-wrap: wrap; gap: 0.5rem 1.5rem; font-size: 0.88rem; }
+    .skills-grid div { min-width: 200px; }
+    .skills-grid strong { font-size: 0.8rem; color: #666; text-transform: uppercase; letter-spacing: 0.5px; }
+
+    @media print {
+      body { padding: 0.5rem; font-size: 12px; }
+      h1 { font-size: 1.5rem; }
+      h2 { margin-top: 1rem; }
+      .entry { margin-bottom: 0.6rem; }
+      .no-print { display: none; }
+    }
+    .print-btn {
+      position: fixed; top: 1rem; right: 1rem;
+      background: #111; color: #fff; border: none;
+      padding: 0.5rem 1rem; cursor: pointer; font-size: 0.8rem;
+    }
+    .print-btn:hover { background: #444; }
+  </style>
+</head>
+<body>
+
+<button class="print-btn no-print" onclick="window.print()">⎙ Print / Save PDF</button>
+
+<!-- HEADER -->
+<h1>Shashank Sharma</h1>
+<p class="subtitle">Full Stack Developer</p>
+<p class="contact">
+  <a href="tel:+918112357010">+91 81123 57010</a>
+  <span>·</span>
+  <a href="mailto:ershashank@gmail.com">ershashank@gmail.com</a>
+  <span>·</span>
+  <a href="https://www.linkedin.com/in/mrshashank/" target="_blank">LinkedIn</a>
+  <span>·</span>
+  <a href="https://github.com/mrshashank" target="_blank">GitHub</a>
+</p>
+
+<!-- SUMMARY -->
+<h2>Profile Summary</h2>
+<p class="summary">
+  Full-stack developer with 4+ years of experience building scalable web and mobile applications.
+  Proven expertise in microservices architecture, real-time systems, and cross-platform development.
+  Currently freelancing with multiple clients across gaming, fintech, e-commerce, and corporate sectors —
+  including DiceCliq (real-money gaming platform), Praarabdh (financial CRM), Brohh.com (e-commerce),
+  and Zentryx.co.in (corporate website).
+</p>
+
+<!-- EXPERIENCE -->
+<h2>Experience</h2>
+
+<div class="entry">
+  <div class="entry-header">
+    <h3>Freelance Full Stack Developer</h3>
+    <span class="period">2024 – Present</span>
+  </div>
+  <p class="company">Self-Employed · Multiple Clients</p>
+  <ul>
+    <li>Serving multiple clients across gaming, fintech, e-commerce, and corporate sectors</li>
+    <li><strong>DiceCliq</strong> — Built a real-money gaming platform: 9 microservices (Go game engine, Kafka, WebSocket), native Kotlin Android & Swift iOS apps, React/Next.js PWA with Phaser, Docker infrastructure, Razorpay payments</li>
+    <li><strong>Praarabdh</strong> (Financial Sector) — Comprehensive CRM with role-based hierarchy (30+ roles), lead management, partner onboarding, training modules, and analytics dashboard. React + Express + PostgreSQL + Prisma</li>
+    <li><strong>Brohh.com</strong> (Clothing Brand) — Full e-commerce platform with storefront, admin dashboard with analytics, and Razorpay payment integration. React + Chakra UI + Node.js/Express + MongoDB</li>
+    <li><strong>Zentryx.co.in</strong> — Corporate website with CMS-driven blog, dynamic service pages, and admin panel. Next.js + Tailwind CSS + Prisma + SQLite + Docker</li>
+    <li><strong>A Brewing Capital</strong> — Website for AMFI-registered mutual fund distributor (ARN: 335800) with SEO, portfolio tools, and SIP planning. React + Vite + Express + Radix UI</li>
+  </ul>
+</div>
+
+<div class="entry">
+  <div class="entry-header">
+    <h3>Full Stack Developer</h3>
+    <span class="period">Dec 2023 – 2024</span>
+  </div>
+  <p class="company">Bharat Escrow · New Delhi</p>
+  <ul>
+    <li>Architected and maintained a scalable web application using MongoDB, Express, React, and Node.js</li>
+    <li>Deployed and optimized the application on AWS EC2 with load balancers, ensuring high availability</li>
+    <li>Mentored and managed a team of interns, providing guidance in full-stack MERN development</li>
+  </ul>
+</div>
+
+<div class="entry">
+  <div class="entry-header">
+    <h3>Front End Developer</h3>
+    <span class="period">Dec 2022 – Dec 2023</span>
+  </div>
+  <p class="company">Detechie Digital Academy Pvt. Ltd. · New Delhi</p>
+  <ul>
+    <li>Built user interfaces using React and Redux</li>
+    <li>Ensured cross-browser and cross-device compatibility</li>
+    <li>Optimized web applications for performance and speed</li>
+  </ul>
+</div>
+
+<div class="entry">
+  <div class="entry-header">
+    <h3>Front End Developer</h3>
+    <span class="period">Jul 2022 – Dec 2022</span>
+  </div>
+  <p class="company">Wings Tech Solutions Pvt. Ltd. · Rajkot</p>
+  <ul>
+    <li>Built interfaces using React, Redux, and Angular</li>
+    <li>Optimized applications for performance and efficient loading times</li>
+  </ul>
+</div>
+
+<div class="entry">
+  <div class="entry-header">
+    <h3>Front End Developer</h3>
+    <span class="period">Jan 2022 – Jun 2022</span>
+  </div>
+  <p class="company">Creware Asia Pvt. Ltd. · Bangalore</p>
+  <ul>
+    <li>Built user interfaces using React and Redux</li>
+    <li>Optimized web applications for performance and cross-device compatibility</li>
+  </ul>
+</div>
+
+<!-- PROJECTS -->
+<h2>Projects</h2>
+
+<div class="entry">
+  <div class="entry-header">
+    <h3>DiceCliq — Real-Money Gaming Platform</h3>
+    <span class="period">2024 – Present</span>
+  </div>
+  <p class="tech">Go · Kotlin · Swift · React · Next.js · Phaser · Kafka · PostgreSQL · Redis · Docker · Nginx · Firebase · Razorpay</p>
+  <ul>
+    <li>Full-stack multi-platform gaming platform: Web PWA, native Android, native iOS, Admin Panel</li>
+    <li>9 microservices with Kafka event streaming, WebSocket real-time gameplay, Razorpay payments</li>
+    <li>Docker Compose orchestration, Nginx reverse proxy, New Relic APM, automated CI/CD deployment</li>
+  </ul>
+</div>
+
+<div class="entry">
+  <div class="entry-header">
+    <h3>DiceCliq — Real-Money Gaming Platform</h3>
+    <span class="period">2024 – Present</span>
+  </div>
+  <p class="tech">Go · Kotlin · Swift · React · Next.js · Phaser · Kafka · PostgreSQL · Redis · Docker · Nginx · Firebase · Razorpay</p>
+  <ul>
+    <li>Full-stack multi-platform gaming platform: Web PWA, native Android, native iOS, Admin Panel</li>
+    <li>9 microservices with Kafka event streaming, WebSocket real-time gameplay, Razorpay payments</li>
+  </ul>
+</div>
+
+<div class="entry">
+  <div class="entry-header">
+    <h3>Praarabdh CRM — Financial Sector</h3>
+    <span class="period">2024 – Present</span>
+  </div>
+  <p class="tech">React · Express · PostgreSQL · Prisma · Radix UI · Tailwind CSS · Netlify</p>
+  <ul>
+    <li>Full CRM with 30+ role-based hierarchy, lead pipeline, partner onboarding, training modules, and analytics</li>
+  </ul>
+</div>
+
+<div class="entry">
+  <div class="entry-header">
+    <h3>Brohh.com — E-Commerce (Clothing)</h3>
+    <span class="period">2024 – Present</span>
+  </div>
+  <p class="tech">React · Chakra UI · Node.js · Express · MongoDB · Razorpay · Firebase · Redux</p>
+  <ul>
+    <li>E-commerce storefront with product catalog, cart, Razorpay checkout, and admin dashboard with analytics</li>
+  </ul>
+</div>
+
+<div class="entry">
+  <div class="entry-header">
+    <h3>Zentryx.co.in — Corporate Website</h3>
+    <span class="period">2024 – Present</span>
+  </div>
+  <p class="tech">Next.js · Tailwind CSS · Prisma · SQLite · Docker · Framer Motion · Swiper</p>
+  <ul>
+    <li>Company website with CMS-driven blog, dynamic service pages, brochure downloads, and admin panel</li>
+  </ul>
+</div>
+
+<div class="entry">
+  <div class="entry-header">
+    <h3>A Brewing Capital — Financial Advisory Website</h3>
+    <span class="period">2024 – Present</span>
+  </div>
+  <p class="tech">React · Vite · Express · Radix UI · Tailwind CSS · Netlify</p>
+  <ul>
+    <li>Website for AMFI-registered mutual fund distributor with SEO, SIP tools, and portfolio management</li>
+  </ul>
+</div>
+
+<div class="entry">
+  <div class="entry-header">
+    <h3>Logo Design Maker</h3>
+    <span class="period">Apr 2024 – Aug 2024</span>
+  </div>
+  <p class="tech">MERN · RTK Query · AWS · Load Balancer</p>
+  <ul>
+    <li>Logo design platform enabling users to create and manage logos with scalable architecture</li>
+  </ul>
+</div>
+
+<div class="entry">
+  <div class="entry-header">
+    <h3>Bharat Escrow</h3>
+    <span class="period">Dec 2023 – Jun 2024</span>
+  </div>
+  <p class="tech">MERN · AWS · Load Balancer</p>
+  <ul>
+    <li>Platform for secure buyer capital management using Escrow accounts for property transactions</li>
+  </ul>
+</div>
+
+<div class="entry">
+  <div class="entry-header">
+    <h3>Bahikhata</h3>
+    <span class="period">Jan 2022 – Jun 2022</span>
+  </div>
+  <p class="tech">MERN</p>
+  <ul>
+    <li>React portal for a platform enabling shop owners to buy/sell old mobile phones</li>
+  </ul>
+</div>
+
+<!-- SKILLS -->
+<h2>Technical Skills</h2>
+<div class="skills-grid">
+  <div><strong>Languages:</strong> Go, Kotlin, Swift, TypeScript, JavaScript, HTML, CSS</div>
+  <div><strong>Frontend:</strong> React, Next.js, Angular, Redux, Vite, Phaser, Capacitor, Radix UI</div>
+  <div><strong>Backend:</strong> Node.js, Express, Gin (Go), Hilt (Kotlin)</div>
+  <div><strong>Databases:</strong> PostgreSQL, MongoDB, Redis, Prisma, Sequelize, Mongoose</div>
+  <div><strong>Infrastructure:</strong> Docker, Nginx, Apache Kafka, AWS EC2, Cloudflare, Let's Encrypt</div>
+  <div><strong>Services:</strong> Firebase, Razorpay, New Relic, WebSockets, REST APIs</div>
+  <div><strong>Tools:</strong> Git, GitHub, VS Code, Postman, Slack</div>
+</div>
+
+<!-- EDUCATION -->
+<h2>Education</h2>
+
+<div class="entry">
+  <div class="entry-header">
+    <h3>B.Tech — Computer Science and Engineering</h3>
+    <span class="period">2017 – 2021</span>
+  </div>
+  <p class="company">Abdul Kalam Technical University · Lucknow, Uttar Pradesh</p>
+</div>
+
+<div class="entry">
+  <div class="entry-header">
+    <h3>Intermediate (XII)</h3>
+    <span class="period">2016 – 2017</span>
+  </div>
+  <p class="company">Lucknow Public School · Lucknow</p>
+</div>
+
+</body>
+</html>
